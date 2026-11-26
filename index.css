@@ -1,0 +1,90 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.bg {
+    background: linear-gradient(135deg, #0B1120, #172554);
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    min-height: 340px;
+    width: 400px;
+    background-color: #172554;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 35px;
+    border-radius: 20px;
+    border: 1px solid #334477;
+}
+
+.heading {
+    font-size: 35px;
+    color: white;
+    letter-spacing: 2px;
+}
+
+.timer {
+    font-size: 55px;
+    font-weight: bold;
+    color: #38BDF8;
+    letter-spacing: 4px;
+    font-family: monospace;
+}
+
+.btn {
+    display: flex;
+    gap: 15px;
+}
+
+button {
+    width: 100px;
+    height: 42px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#Startbtn {
+    background-color: #22C55E;
+}
+
+#Resetbtn {
+    background-color: #64748B;
+}
+
+#StopBtn {
+    background-color: #EF4444;
+}
+
+
+.heading {
+        font-size: 30px;
+}
+
+.timer {
+        font-size: 45px;
+}
+
+.btn {
+        gap: 8px;
+}
+
+button {
+        width: 85px;
+}
+
